@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.deepakshe/youtube-channel-sponsor-email-lead-finder-mcp-api",
+  "title": "YouTube Creator Sponsor & Business Email Finder MCP Server",
+  "description": "Discover brand sponsors, affiliate partnerships, and public business inquiry emails from top YouTube channels. Export creator sponsorship leads to CSV & JSON. Zero proxies. Zapier ready. PPE ($0.003/i",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/deepaksheoran172/youtube-channel-sponsor-email-lead-finder",
+  "repository": {
+    "url": "https://github.com/deepakshe/youtube-channel-sponsor-email-lead-finder-mcp-api",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@apify/actors-mcp-server",
+      "version": "latest",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API Token ($5 free monthly allowance included)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "transport": {
+        "type": "streamable-http",
+        "url": "https://mcp.apify.com/?tools=deepaksheoran172/youtube-channel-sponsor-email-lead-finder"
+      }
+    }
+  ]
+}

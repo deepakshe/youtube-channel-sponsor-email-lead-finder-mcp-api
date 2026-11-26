@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "deepakshe"
+  ],
+  "name": "youtube-channel-sponsor-email-lead-finder-mcp-api",
+  "description": "Discover brand sponsors, affiliate partnerships, and public business inquiry emails from top YouTube channels. Export creator sponsorship leads to CSV & JSON. Zero proxies. Zapier ready. PPE ($0.003/item with 10 free preview records)."
+}

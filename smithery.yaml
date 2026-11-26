@@ -1,0 +1,18 @@
+# Smithery.ai MCP Server Manifest
+name: youtube-channel-sponsor-email-lead-finder-mcp-api
+version: 1.0.0
+description: "Discover brand sponsors, affiliate partnerships, and public business inquiry emails from top YouTube channels. Export creator sponsorship leads to CSV & JSON. Zero proxies. Zapier ready. PPE ($0.003/item with 10 free preview records)."
+startCommand:
+  type: stdio
+  config:
+    command: npx
+    args:
+      - "-y"
+      - "@apify/actors-mcp-server"
+      - "--actors"
+      - "deepaksheoran172/youtube-channel-sponsor-email-lead-finder"
+    env:
+      APIFY_TOKEN:
+        type: string
+        description: "Your Apify API Token ($5/month free credits included)"
+        required: true
